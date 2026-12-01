@@ -6,7 +6,7 @@
 
 <div align="center">
 
-**[View Prototype](http://localhost:5173)** · **[Problem and Vision](#problem-and-vision)** · **[Features](#key-features)** · **[Roadmap](#product-roadmap)** · **[Setup](#getting-started)**
+**[View Prototype](https://kartikeymall-fantastic-train.vercel.app/)** · **[Problem and Vision](#problem-and-vision)** · **[Features](#key-features)** · **[Roadmap](#product-roadmap)** · **[Setup](#getting-started)**
 
 </div>
 
