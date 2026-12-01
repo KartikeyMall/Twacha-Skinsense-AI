@@ -115,6 +115,14 @@ Photos are processed locally in the browser for the MVP. No server-side image st
 
 Product names and prices in the demo are illustrative and will require verified catalog, inventory, brand-partnership, and affiliate or marketplace data in production.
 
+## Screenshots
+
+| Dashboard | Weather | Recommendations |
+| --- | --- | --- |
+| ![Dashboard screenshot](screenshots/dashboard.png) | ![Weather screenshot](screenshots/weather.png) | ![Product recommendations screenshot](screenshots/recommendations.png) |
+
+Live demo: [Twacha on Vercel](https://kartikeymall-fantastic-train.vercel.app/).
+
 ## India-focused approach
 
 The platform is intentionally not modeled around a single Indian skin tone or climate.
